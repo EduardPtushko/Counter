@@ -33,7 +33,7 @@
                                             <color key="baseForegroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                         </buttonConfiguration>
                                         <connections>
-                                            <action selector="decreaseCounter:" destination="BYZ-38-t0r" eventType="touchUpInside" id="IE8-j6-asB"/>
+                                            <action selector="decreaseButtonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="NFx-tN-IvX"/>
                                         </connections>
                                     </button>
                                     <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="jas-85-abq">
@@ -44,7 +44,7 @@
                                             <color key="baseForegroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                                         </buttonConfiguration>
                                         <connections>
-                                            <action selector="increaseCounter:" destination="BYZ-38-t0r" eventType="touchUpInside" id="dhj-jC-hzG"/>
+                                            <action selector="increaseButtonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="cpv-4l-jZu"/>
                                         </connections>
                                     </button>
                                 </subviews>
@@ -66,7 +66,7 @@
                                     <fontDescription key="titleFontDescription" name="Helvetica" family="Helvetica" pointSize="14"/>
                                 </buttonConfiguration>
                                 <connections>
-                                    <action selector="resetCounter:" destination="BYZ-38-t0r" eventType="touchUpInside" id="tkv-Fd-Mzz"/>
+                                    <action selector="resetButtonTapped:" destination="BYZ-38-t0r" eventType="touchUpInside" id="tKH-Cl-gKy"/>
                                 </connections>
                             </button>
                         </subviews>
