@@ -10,37 +10,38 @@ import UIKit
 class ViewController: UIViewController {
     private var counter: Int = 0
 
-    @IBOutlet weak var countLabel: UILabel!
-    @IBOutlet weak var historyTextView: UITextView!
-    
+    @IBOutlet private weak var countLabel: UILabel!
+    @IBOutlet private weak var historyTextView: UITextView!
+
     override func viewDidLoad() {
         super.viewDidLoad()
     }
 
-    @IBAction func resetButton(_ sender: Any) {
+    @IBAction private func resetCounter(_ sender: Any) {
         counter = 0
         countLabel.text = "\(counter)"
-        let text = "\(Date.now.formatted(date: .abbreviated, time: .standard)): значение сброшено"
-        historyTextView.text += "\n\(text)"
+        addToHistoryText(text: "значение сброшено")
     }
-    
-    @IBAction func decreaseButton(_ sender: Any) {
+
+    @IBAction private func decreaseCounter(_ sender: Any) {
         if counter <= 0 {
-            let text = "\(Date.now.formatted(date: .abbreviated, time: .standard)): попытка уменьшить значение счетчика ниже 0"
-            historyTextView.text += "\n\(text)"
+            addToHistoryText(text: "попытка уменьшить значение счетчика ниже 0")
         } else {
             counter -= 1
             countLabel.text = "\(counter)"
-            let text = "\(Date.now.formatted(date: .abbreviated, time: .standard)): значение изменено на -1"
-            historyTextView.text += "\n\(text)"
+            addToHistoryText(text: "значение изменено на -1")
         }
     }
-    
-    @IBAction func increaseButton(_ sender: Any) {
+
+    @IBAction private func increaseCounter(_ sender: Any) {
         counter += 1
         countLabel.text = "\(counter)"
-        let text = "\(Date.now.formatted(date: .abbreviated, time: .standard)): значение изменено на +1"
+        addToHistoryText(text: "значение изменено на +1")
+    }
+
+    private func addToHistoryText(text: String) {
+        let text =
+            "\(Date.now.formatted(date: .abbreviated, time: .standard)): \(text)"
         historyTextView.text += "\n\(text)"
     }
 }
-
